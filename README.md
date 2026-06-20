@@ -1,17 +1,48 @@
-# intellilog_2
+# 🛡️ IntelliLog: AI-Based Smart Hall Access and Attendance System
 
-A new Flutter project.
+**IntelliLog** হলো একটি আর্টিফিশিয়াল ইন্টেলিজেন্স (AI) এবং ফেস রিকগনিশন প্রযুক্তিনির্ভর স্মার্ট আবাসিক হল ম্যানেজমেন্ট সিস্টেম। এটি সনাতন পদ্ধতির ম্যানুয়াল খাতা-কলমের হাজিরা ব্যবস্থার অবসান ঘটিয়ে আবাসিক হলের নিরাপত্তা ও অ্যাক্সেস কন্ট্রোলকে সম্পূর্ণ ডিজিটাল ও রিয়েল-টাইম করে তোলে।
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 👥 প্রজেক্ট টিম (Submitted By)
+* **Rahmatul Islam Ratul** (ID: 2303016)
+* **Faria Naz Tama** (ID: 2303025)
+* **Ishrat Jahan** (ID: 2303041)
 
-A few resources to get you started if this is your first Flutter project:
+**তত্ত্বাবধানে (Submitted To):**
+* **Md. Moshiur Rahman**, Lecturer, Department of Software Engineering, University of Frontier Technology, Bangladesh.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🚀 প্রধান ফিচারসমূহ (Key Features)
+
+1. **মাল্টি-রোল পোর্টাল (Role-Based Access):** অ্যাপটিতে ৩টি আলাদা প্যানেল রয়েছে:
+   * **Student Portal:** ডিজিটাল আবাসিক আইডি কার্ড এবং লাইভ ইনসাইড/আউটসাইড স্ট্যাটাস প্রদর্শন।
+   * **Gate Security Terminal:** ML Kit ফেস ডিটেকশন এবং অ্যাপরাইট রিয়েল-টাইম ক্লাউড সিঙ্কসহ লাইভ ক্যামেরা স্ক্যানার।
+   * **Hall Authority Panel:** হলের বর্তমান ইনসাইড/আউটসাইড শিক্ষার্থীর লাইভ পরিসংখ্যান এবং নতুন শিক্ষার্থী নিবন্ধনের সুবিধা।
+2. **রিয়েল-টাইম ডাটা সিঙ্ক (Appwrite Realtime):** গেটে গার্ড কোনো শিক্ষার্থীর মুখমন্ডল স্ক্যান করার সাথে সাথে কোনো প্রকার রিফ্রেশ ছাড়াই শিক্ষার্থীর ড্যাশবোর্ড এবং শিক্ষকের অ্যাডমিন ম্যাট্রিক্সের ডাটা স্বয়ংক্রিয়ভাবে আপডেট হয়ে যায়।
+3. **অন-ডিভাইস ফেস ডিটেকশন:** নির্ভুলভাবে মুখমন্ডল সনাক্তকরণের জন্য এতে **Google ML Kit Face Detection** ব্যবহার করা হয়েছে।
+4. **ক্লাউড স্টোরেজ ও ডাটাবেজ:** শিক্ষার্থীদের ছবি ও ফেস এমবেডিং ডাটা নিরাপদে সংরক্ষণের জন্য **Appwrite Cloud Storage & Databases** ব্যবহৃত হয়েছে।
+
+---
+
+## 📂 ফাইল স্ট্রাকচার (Project Directory Structure)
+
+আপনার ফ্ল্যাটার (Flutter) প্রজেক্টের `lib/` ফোল্ডারের ভেতরের আর্কিটেকচার:
+
+```text
+lib/
+│
+├── main.dart                      # রোল সিলেকশন বা পোর্টাল এন্ট্রি স্ক্রিন
+│
+├── models/
+│   └── student_model.dart         # স্টুডেন্ট ডাটা মডেল ও JSON পার্সিং লজিক
+│
+├── services/
+│   └── appwrite_service.dart      # অ্যাপরাইট ডাটাবেজ, স্টোরেজ ও রিয়েল-টাইম লিসেনার
+│
+└── screens/
+    ├── student_dashboard.dart     # শিক্ষার্থীর ডিজিটাল ফেস আইডি কার্ড স্ক্রিন
+    ├── guard_dashboard.dart       # গার্ডের জন্য লাইভ ক্যামেরা ফেস স্ক্যানার স্ক্রিন
+    ├── authority_dashboard.dart   # শিক্ষকদের পরিসংখ্যান ও এডমিন ড্যাশবোর্ড
+    └── add_student_screen.dart    # নতুন শিক্ষার্থীর প্রোফাইল ও ফেস ইমেজ আপলোড স্ক্রিন
